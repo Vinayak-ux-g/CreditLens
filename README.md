@@ -225,3 +225,13 @@ To use a real dataset instead: download any loan-default CSV from Kaggle, put it
 ---
 
 *Built by Vinayak Gavade — data analyst, Pune. MIT licensed.*
+
+---
+
+## Another project by the same author: GitIQ
+
+[GitIQ](https://gitiq.gitiq.workers.dev) is my free GitHub profile analyzer: it scores any public GitHub profile 0–100, breaks down language DNA, contribution patterns and repository health, and ships 26 free tools (profile roast, README generator, badge generator, head-to-head compare, live leaderboards). No signup — everything runs live on the official GitHub API.
+
+![GitIQ player card](https://gitiq.gitiq.workers.dev/api/card/Vinayak-ux-g?type=player)
+
+Try it free: **https://gitiq.gitiq.workers.dev**
